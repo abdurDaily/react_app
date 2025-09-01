@@ -9,6 +9,7 @@ const App = () => {
       <Header />
       <Outlet />
       <Footer />
+      {/* lkj */}
     </div>
   );
 };
