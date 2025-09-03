@@ -2,7 +2,9 @@
 
 
 @import "tailwindcss";
-
+svg{
+  display: inline-block !important;
+}
 
 @theme {
   --font-popins: "poppins", sans-serif;
